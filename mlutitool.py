@@ -159,7 +159,7 @@ def run_agent(query: str, status):
 
     for _ in range(MAX_AGENT_STEPS):
         response = client.chat.completions.create(
-            model="llama-3.3-70b-versatile",
+            model="openai/gpt-oss-120b",
             response_format={"type": "json_object"},
             messages=st.session_state.messages,
         )
